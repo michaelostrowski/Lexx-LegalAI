@@ -43,7 +43,7 @@ export default function DraftHistoryPage() {
                   Saved on {new Date(draft.timestamp).toLocaleString()}
                 </p>
                 <div className="flex justify-between items-center">
-                  <Link href={`/docs/draft/${draft.category}/${draft.slug}`}>
+                  <Link href={`/docs/${draft.slug}`}>
                     <Button size="sm" variant="default" className="bg-green-700">
                       Load Draft
                     </Button>
